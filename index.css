@@ -47,22 +47,12 @@ body {
 	            0 25px 50px 0 rgba(0, 0, 0, 0.1);
 }
 
-.todoapp input::-webkit-input-placeholder {
-	font-style: italic;
-	font-weight: 400;
-	color: rgba(0, 0, 0, 0.4);
-}
-
-.todoapp input::-moz-placeholder {
-	font-style: italic;
-	font-weight: 400;
-	color: rgba(0, 0, 0, 0.4);
-}
-
+/* TEST ONLY: just the standard ::placeholder rule, in red. A red placeholder
+   proves the browser applies ::placeholder (no prefixed fallback left). */
 .todoapp input::placeholder {
 	font-style: italic;
 	font-weight: 400;
-	color: rgba(0, 0, 0, 0.4);
+	color: red;
 }
 
 .todoapp h1 {
